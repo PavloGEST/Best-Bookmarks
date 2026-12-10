@@ -1,0 +1,174 @@
+{
+  "name": "best-bookmarks",
+  "publisher": "PavloGEST",
+  "displayName": "Best Bookmarks",
+  "description": "Best Bookmarks",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.109.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "l10n": "./l10n",
+  "contributes": {
+    "commands": [
+      {
+        "command": "bkm.DeleteBookmark",
+        "title": "%cmd.deleteBookmark%"
+      },
+      {
+        "command": "bkm.AddRedBookmark",
+        "title": "%cmd.addRedBookmark%"
+      },
+      {
+        "command": "bkm.AddBlueBookmark",
+        "title": "%cmd.addBlueBookmark%"
+      },
+      {
+        "command": "bkm.AddGreenBookmark",
+        "title": "%cmd.addGreenBookmark%"
+      },
+      {
+        "command": "bkm.DeleteAllBookmarks",
+        "title": "%cmd.deleteAllBookmarks%"
+      },
+      {
+        "command": "bkm.SearchBookmarks",
+        "title": "%cmd.searchBookmarks%"
+      },
+      {
+        "command": "bkm.RenameBookmark",
+        "title": "%cmd.renameBookmark%"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "bkm.AddRedBookmark",
+          "when": "editorTextFocus || editorHasSelection",
+          "group": "navigation"
+        },
+        {
+          "command": "bkm.AddBlueBookmark",
+          "when": "editorTextFocus || editorHasSelection",
+          "group": "navigation"
+        },
+        {
+          "command": "bkm.AddGreenBookmark",
+          "when": "editorTextFocus || editorHasSelection",
+          "group": "navigation"
+        },
+        {
+          "command": "bkm.DeleteBookmark",
+          "when": "(editorTextFocus || editorHasSelection || view == bkm.bookmarkView) && bkm.hasBookmarkSelected",
+          "group": "navigation"
+        }
+      ],
+      "view/item/context": [
+        {
+          "command": "bkm.DeleteBookmark",
+          "when": "(view == bkm.bookmarkView && viewItem == Bookmark) && bkm.hasBookmarkSelected"
+        },
+        {
+          "command": "bkm.RenameBookmark",
+          "when": "(view == bkm.bookmarkView && viewItem == Bookmark) && bkm.hasBookmarkSelected"
+        },
+        {
+          "command": "bkm.DeleteAllBookmarks",
+          "when": "view == bkm.bookmarkView"
+        }
+      ]
+    },
+    "configuration": [
+      {
+        "title": "%config.title%",
+        "properties": {
+          "bkm.isHoverVisible": {
+            "type": "boolean",
+            "default": true,
+            "description": "%config.isHoverVisible%"
+          },
+          "bkm.isAfterOnLineVisible": {
+            "type": "boolean",
+            "default": true,
+            "description": "%config.isAfterOnLineVisible%"
+          },
+          "bkm.isGetterIconVisible": {
+            "type": "boolean",
+            "default": true,
+            "description": "%config.isGetterIconVisible%"
+          },
+          "bkm.isBackgroudColorVisible": {
+            "type": "boolean",
+            "default": true,
+            "description": "%config.isBackgroudColorVisible%"
+          },
+          "bkm.isAutoComment": {
+            "type": "boolean",
+            "default": true,
+            "description": "%config.isAutoComment%"
+          }
+        }
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "bkm.AddRedBookmark",
+        "key": "alt+a",
+        "when": "editorTextFocus || editorHasSelection"
+      },
+      {
+        "command": "bkm.AddBlueBookmark",
+        "key": "alt+b",
+        "when": "editorTextFocus || editorHasSelection"
+      },
+      {
+        "command": "bkm.AddGreenBookmark",
+        "key": "alt+g",
+        "when": "editorTextFocus || editorHasSelection"
+      },
+      {
+        "command": "bkm.DeleteBookmark",
+        "key": "alt+d",
+        "when": "(editorTextFocus || editorHasSelection) && bkm.hasBookmarkSelected"
+      },
+      {
+        "command": "bkm.SearchBookmarks",
+        "key": "alt+s",
+        "when": "editorTextFocus || editorHasSelection"
+      }
+    ],
+    "views": {
+      "explorer": [
+        {
+          "id": "bkm.bookmarkView",
+          "name": "%view.bookmarks%",
+          "icon": "media/bookmarks/default.svg"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.109.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "typescript-eslint": "^8.54.0",
+    "eslint": "^9.39.2",
+    "typescript": "^5.9.3",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}

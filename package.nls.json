@@ -1,0 +1,16 @@
+{
+  "cmd.deleteBookmark": "Best Bookmarks: Delete bookmark",
+  "cmd.addRedBookmark": "Best Bookmarks: Add Red bookmark",
+  "cmd.addBlueBookmark": "Best Bookmarks: Add Blue bookmark",
+  "cmd.addGreenBookmark": "Best Bookmarks: Add Green bookmark",
+  "cmd.deleteAllBookmarks": "Best Bookmarks: Delete all bookmarks",
+  "cmd.searchBookmarks": "Best Bookmarks: Search bookmarks",
+  "cmd.renameBookmark": "Best Bookmarks: Rename bookmark",
+  "config.title": "Best Bookmarks",
+  "config.isHoverVisible": "Enable hover preview for bookmarks",
+  "config.isAfterOnLineVisible": "Show bookmark comment after the line",
+  "config.isGetterIconVisible": "Show bookmark icon in the gutter",
+  "config.isBackgroudColorVisible": "Highlight bookmarked lines with background color",
+  "config.isAutoComment": "Automatically use selected text as bookmark comment",
+  "view.bookmarks": "Bookmarks"
+}

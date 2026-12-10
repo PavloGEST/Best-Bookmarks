@@ -1,0 +1,16 @@
+{
+  "cmd.deleteBookmark": "Best Bookmarks: Видалити закладку",
+  "cmd.addRedBookmark": "Best Bookmarks: Додати червону закладку",
+  "cmd.addBlueBookmark": "Best Bookmarks: Додати синю закладку",
+  "cmd.addGreenBookmark": "Best Bookmarks: Додати зелену закладку",
+  "cmd.deleteAllBookmarks": "Best Bookmarks: Видалити всі закладки",
+  "cmd.searchBookmarks": "Best Bookmarks: Пошук закладок",
+  "cmd.renameBookmark": "Best Bookmarks: Перейменувати закладку",
+  "config.title": "Best Bookmarks",
+  "config.isHoverVisible": "Увімкнути попередній перегляд при наведенні",
+  "config.isAfterOnLineVisible": "Показувати коментар закладки після рядка",
+  "config.isGetterIconVisible": "Показувати іконку закладки на полі",
+  "config.isBackgroudColorVisible": "Підсвічувати рядки закладок кольором фону",
+  "config.isAutoComment": "Автоматично використовувати виділений текст як коментар закладки",
+  "view.bookmarks": "Закладки"
+}

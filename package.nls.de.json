@@ -1,0 +1,16 @@
+{
+  "cmd.deleteBookmark": "Best Bookmarks: Lesezeichen löschen",
+  "cmd.addRedBookmark": "Best Bookmarks: Rotes Lesezeichen hinzufügen",
+  "cmd.addBlueBookmark": "Best Bookmarks: Blaues Lesezeichen hinzufügen",
+  "cmd.addGreenBookmark": "Best Bookmarks: Grünes Lesezeichen hinzufügen",
+  "cmd.deleteAllBookmarks": "Best Bookmarks: Alle Lesezeichen löschen",
+  "cmd.searchBookmarks": "Best Bookmarks: Lesezeichen suchen",
+  "cmd.renameBookmark": "Best Bookmarks: Lesezeichen umbenennen",
+  "config.title": "Best Bookmarks",
+  "config.isHoverVisible": "Hover-Vorschau für Lesezeichen aktivieren",
+  "config.isAfterOnLineVisible": "Lesezeichen-Kommentar nach der Zeile anzeigen",
+  "config.isGetterIconVisible": "Lesezeichen-Symbol im Randbereich anzeigen",
+  "config.isBackgroudColorVisible": "Markierte Zeilen mit Hintergrundfarbe hervorheben",
+  "config.isAutoComment": "Ausgewählten Text automatisch als Lesezeichen-Kommentar verwenden",
+  "view.bookmarks": "Lesezeichen"
+}
