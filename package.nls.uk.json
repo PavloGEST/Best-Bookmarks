@@ -6,6 +6,8 @@
   "cmd.deleteAllBookmarks": "Best Bookmarks: Видалити всі закладки",
   "cmd.searchBookmarks": "Best Bookmarks: Пошук закладок",
   "cmd.renameBookmark": "Best Bookmarks: Перейменувати закладку",
+  "cmd.nextBookmark": "Best Bookmarks: Наступна закладка",
+  "cmd.previousBookmark": "Best Bookmarks: Попередня закладка",
   "config.title": "Best Bookmarks",
   "config.isHoverVisible": "Увімкнути попередній перегляд при наведенні",
   "config.isAfterOnLineVisible": "Показувати коментар закладки після рядка",

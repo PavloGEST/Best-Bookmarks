@@ -7,8 +7,9 @@ export class BookmarkIcon {
   public readonly uri: vscode.Uri;
   protected fileName: string;
   public readonly color: string;
-  public readonly lineDecoration: vscode.TextEditorDecorationType;
   public readonly colorName: string;
+  private getter?: { key: string; decoration: vscode.TextEditorDecorationType };
+  private line?: { key: boolean; decoration: vscode.TextEditorDecorationType };
 
   constructor(
     context: vscode.ExtensionContext,
@@ -25,17 +26,31 @@ export class BookmarkIcon {
       fileName,
     );
     this.colorName = new.target.name;
-    this.lineDecoration = vscode.window.createTextEditorDecorationType({
-      ...(Config.isBackgroudColorVisible && {
-        backgroundColor: hexToRgba(this.color, 0.2),
-      }),
+  }
+  public getLineDecoration(): vscode.TextEditorDecorationType {
+    const key = Config.isBackgroudColorVisible;
+    if (this.line?.key === key) return this.line.decoration;
+
+    const decoration = vscode.window.createTextEditorDecorationType({
+      ...(key && { backgroundColor: hexToRgba(this.color, 0.2) }),
       isWholeLine: true,
       overviewRulerColor: this.color,
       overviewRulerLane: vscode.OverviewRulerLane.Right,
     });
+    this.line = { key, decoration };
+    return decoration;
   }
   public getGetterDecotarion(text: string): vscode.TextEditorDecorationType {
-    return vscode.window.createTextEditorDecorationType({
+    // Reuse the decoration: creating one per update leaks on every keystroke.
+    // BookmarkManager.update() disposes the replaced one.
+    const key = JSON.stringify([
+      text,
+      Config.isGetterIconVisible,
+      Config.isAfterOnLineVisible,
+    ]);
+    if (this.getter?.key === key) return this.getter.decoration;
+
+    const decoration = vscode.window.createTextEditorDecorationType({
       ...(Config.isGetterIconVisible && {
         gutterIconPath: this.uri,
         gutterIconSize: "16px",
@@ -49,25 +64,27 @@ export class BookmarkIcon {
         },
       }),
     });
+    this.getter = { key, decoration };
+    return decoration;
   }
 }
 
 export class Red extends BookmarkIcon {
   constructor(context: vscode.ExtensionContext) {
     const color = "#fa003f";
-    super(context, "Red.svg", color);
+    super(context, "red.svg", color);
   }
 }
 export class Blue extends BookmarkIcon {
   constructor(context: vscode.ExtensionContext) {
     const color = "#01baef";
-    super(context, "Blue.svg", color);
+    super(context, "blue.svg", color);
   }
 }
 export class Green extends BookmarkIcon {
   constructor(context: vscode.ExtensionContext) {
     const color = "#84e296";
-    super(context, "Green.svg", color);
+    super(context, "green.svg", color);
   }
 }
 

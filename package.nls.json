@@ -6,6 +6,8 @@
   "cmd.deleteAllBookmarks": "Best Bookmarks: Delete all bookmarks",
   "cmd.searchBookmarks": "Best Bookmarks: Search bookmarks",
   "cmd.renameBookmark": "Best Bookmarks: Rename bookmark",
+  "cmd.nextBookmark": "Best Bookmarks: Next bookmark",
+  "cmd.previousBookmark": "Best Bookmarks: Previous bookmark",
   "config.title": "Best Bookmarks",
   "config.isHoverVisible": "Enable hover preview for bookmarks",
   "config.isAfterOnLineVisible": "Show bookmark comment after the line",

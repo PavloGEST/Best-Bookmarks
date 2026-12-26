@@ -1,14 +1,18 @@
-[eu](README.md) | [🇺🇦 Українська](README.uk.md) | [🇩🇪 Deutsch](README.de.md)
+[🇬🇧 English](README.md) | [🇺🇦 Українська](README.uk.md) | [🇩🇪 Deutsch](README.de.md)
 
 ---
 
 <p align="center">
-  <img src="media/icon.svg" width="128" alt="Best Bookmarks icon">
+  <img src="media/icon.png" width="128" alt="Best Bookmarks icon">
 </p>
 
 <h1 align="center">Best Bookmarks</h1>
 
 **Farbige Code-Lesezeichen für Visual Studio Code** — markieren Sie wichtige Zeilen mit roten, blauen und grünen Lesezeichen, fügen Sie Kommentare hinzu und navigieren Sie mühelos durch Ihre Codebasis.
+
+<p align="center">
+  <img src="media/screenshots/demo.gif" alt="Lesezeichen hinzufügen, suchen und durchblättern">
+</p>
 
 ---
 
@@ -23,7 +27,9 @@
 - **Hover-Vorschau** — bewegen Sie den Mauszeiger über ein Lesezeichen für Details
 - **Suchpanel** — schnelle Suche nach Kommentar, Datei oder Text (`Alt+S`)
 - **Explorer-Baumansicht** — alle Lesezeichen nach Datei organisiert in der Seitenleiste
-- **Persistente Speicherung** — Lesezeichen werden in `.vscode/bookmarks.json` gespeichert
+- **Nächstes / vorheriges** — zwischen Lesezeichen springen, auch über Dateien hinweg (`Alt+N` / `Alt+P`)
+- **Lesezeichen folgen dem Code** — beim Bearbeiten von Zeilen und Umbenennen von Dateien
+- **Persistente Speicherung** — Lesezeichen werden in `.vscode/bookmarks.json` gespeichert (relative Pfade, getrennt für jeden Workspace-Ordner)
 
 ---
 
@@ -45,6 +51,8 @@
 | Grünes Lesezeichen hinzufügen | `Alt+G` | Grünes Lesezeichen an der Cursorposition |
 | Lesezeichen löschen | `Alt+D` | Lesezeichen an der Cursorposition entfernen |
 | Lesezeichen suchen | `Alt+S` | Lesezeichen-Suchpanel öffnen |
+| Nächstes Lesezeichen | `Alt+N` | Zum nächsten Lesezeichen springen |
+| Vorheriges Lesezeichen | `Alt+P` | Zum vorherigen Lesezeichen springen |
 | Lesezeichen umbenennen | — | Kommentar des Lesezeichens umbenennen |
 | Alle Lesezeichen löschen | — | Alle Lesezeichen entfernen |
 

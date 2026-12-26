@@ -5,5 +5,8 @@
   "My Bookmark": "Mein Lesezeichen",
   "Search bookmarks by comment, file or text": "Lesezeichen nach Kommentar, Datei oder Text suchen",
   "Cannot open file for bookmark: ": "Datei für Lesezeichen kann nicht geöffnet werden: ",
+  "Delete all": "Alle löschen",
+  "Delete all bookmarks ({0})?": "Alle Lesezeichen löschen ({0})?",
+  "This cannot be undone.": "Dies kann nicht rückgängig gemacht werden.",
   "Icon \"{0}\" not found": "Symbol \"{0}\" nicht gefunden"
 }

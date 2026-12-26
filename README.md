@@ -1,14 +1,18 @@
-[EU English](README.md) | [🇺🇦 Українська](README.uk.md) | [🇩🇪 Deutsch](README.de.md)
+[🇬🇧 English](README.md) | [🇺🇦 Українська](README.uk.md) | [🇩🇪 Deutsch](README.de.md)
 
 ---
 
 <p align="center">
-  <img src="media/icon.svg" width="128" alt="Best Bookmarks icon">
+  <img src="media/icon.png" width="128" alt="Best Bookmarks icon">
 </p>
 
 <h1 align="center">Best Bookmarks</h1>
 
 **Colored code bookmarks for Visual Studio Code** — mark important lines with Red, Blue, and Green bookmarks, add comments, and navigate your codebase with ease.
+
+<p align="center">
+  <img src="media/screenshots/demo.gif" alt="Adding, searching and browsing bookmarks">
+</p>
 
 ---
 
@@ -23,7 +27,9 @@
 - **Hover preview** — hover over a bookmark to see its details
 - **Search panel** — quickly find bookmarks by comment, file, or text (`Alt+S`)
 - **Explorer tree view** — all bookmarks organized by file in the sidebar
-- **Persistent storage** — bookmarks are saved to `.vscode/bookmarks.json`
+- **Next / previous** — jump between bookmarks, across files (`Alt+N` / `Alt+P`)
+- **Bookmarks follow your code** — they move with edited lines and renamed files
+- **Persistent storage** — bookmarks are saved to `.vscode/bookmarks.json` with relative paths, separately for each workspace folder
 
 ---
 
@@ -45,6 +51,8 @@
 | Add Green Bookmark | `Alt+G` | Add a green bookmark at cursor |
 | Delete Bookmark | `Alt+D` | Remove bookmark at cursor |
 | Search Bookmarks | `Alt+S` | Open bookmark search panel |
+| Next Bookmark | `Alt+N` | Go to the next bookmark |
+| Previous Bookmark | `Alt+P` | Go to the previous bookmark |
 | Rename Bookmark | — | Rename the bookmark comment |
 | Delete All Bookmarks | — | Remove all bookmarks |
 

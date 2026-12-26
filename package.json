@@ -1,14 +1,32 @@
 {
-  "name": "best-bookmarks",
+  "name": "TheBestBookmarks",
   "publisher": "PavloGEST",
-  "displayName": "Best Bookmarks",
-  "description": "Best Bookmarks",
+  "displayName": "The Best Bookmarks",
+  "description": "Red, blue and green code bookmarks with comments, search, next/previous navigation and a tree view. They move with your code and are saved in the project.",
+  "icon": "media/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PavloGEST/Best-Bookmarks.git"
+  },
   "version": "0.0.1",
   "engines": {
     "vscode": "^1.109.0"
   },
   "categories": [
+    "Visualization",
     "Other"
+  ],
+  "keywords": [
+    "bookmark",
+    "bookmarks",
+    "marks",
+    "navigation",
+    "highlight",
+    "annotations",
+    "comments",
+    "notes",
+    "gutter",
+    "productivity"
   ],
   "activationEvents": [
     "onStartupFinished"
@@ -19,7 +37,8 @@
     "commands": [
       {
         "command": "bkm.DeleteBookmark",
-        "title": "%cmd.deleteBookmark%"
+        "title": "%cmd.deleteBookmark%",
+        "icon": "$(trash)"
       },
       {
         "command": "bkm.AddRedBookmark",
@@ -35,11 +54,21 @@
       },
       {
         "command": "bkm.DeleteAllBookmarks",
-        "title": "%cmd.deleteAllBookmarks%"
+        "title": "%cmd.deleteAllBookmarks%",
+        "icon": "$(clear-all)"
       },
       {
         "command": "bkm.SearchBookmarks",
-        "title": "%cmd.searchBookmarks%"
+        "title": "%cmd.searchBookmarks%",
+        "icon": "$(search)"
+      },
+      {
+        "command": "bkm.NextBookmark",
+        "title": "%cmd.nextBookmark%"
+      },
+      {
+        "command": "bkm.PreviousBookmark",
+        "title": "%cmd.previousBookmark%"
       },
       {
         "command": "bkm.RenameBookmark",
@@ -69,14 +98,31 @@
           "group": "navigation"
         }
       ],
+      "view/title": [
+        {
+          "command": "bkm.SearchBookmarks",
+          "when": "view == bkm.bookmarkView",
+          "group": "navigation@1"
+        },
+        {
+          "command": "bkm.DeleteAllBookmarks",
+          "when": "view == bkm.bookmarkView",
+          "group": "navigation@2"
+        }
+      ],
       "view/item/context": [
         {
           "command": "bkm.DeleteBookmark",
-          "when": "(view == bkm.bookmarkView && viewItem == Bookmark) && bkm.hasBookmarkSelected"
+          "when": "view == bkm.bookmarkView && viewItem == Bookmark",
+          "group": "inline"
+        },
+        {
+          "command": "bkm.DeleteBookmark",
+          "when": "view == bkm.bookmarkView && viewItem == Bookmark"
         },
         {
           "command": "bkm.RenameBookmark",
-          "when": "(view == bkm.bookmarkView && viewItem == Bookmark) && bkm.hasBookmarkSelected"
+          "when": "view == bkm.bookmarkView && viewItem == Bookmark"
         },
         {
           "command": "bkm.DeleteAllBookmarks",
@@ -141,6 +187,16 @@
         "command": "bkm.SearchBookmarks",
         "key": "alt+s",
         "when": "editorTextFocus || editorHasSelection"
+      },
+      {
+        "command": "bkm.NextBookmark",
+        "key": "alt+n",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "bkm.PreviousBookmark",
+        "key": "alt+p",
+        "when": "editorTextFocus"
       }
     ],
     "views": {
@@ -159,7 +215,9 @@
     "watch": "tsc -watch -p ./",
     "pretest": "npm run compile && npm run lint",
     "lint": "eslint src",
-    "test": "vscode-test"
+    "test": "vscode-test",
+    "test:unit": "bun test ./test",
+    "test:live": "bun test/live.ts"
   },
   "devDependencies": {
     "@types/vscode": "^1.109.0",

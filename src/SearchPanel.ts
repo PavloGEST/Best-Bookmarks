@@ -114,19 +114,8 @@ export class SearchPanel {
       return;
     }
 
-    const bk = sel.bookmark;
-    try {
-      const doc = await vscode.workspace.openTextDocument(bk.filePath);
-      const ed = await vscode.window.showTextDocument(doc);
-      ed.selection = bk.selection;
-      ed.revealRange(bk.selection, vscode.TextEditorRevealType.InCenter);
-    } catch (err) {
-      vscode.window.showErrorMessage(
-        vscode.l10n.t("Cannot open file for bookmark: ") + bk.filePath,
-      );
-    } finally {
-      this.qp.hide();
-    }
+    await this.bookmarkManager.openBookmark(sel.bookmark);
+    this.qp?.hide();
   }
 
   private simpleScore(text: string, query: string): number {

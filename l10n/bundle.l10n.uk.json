@@ -5,5 +5,8 @@
   "My Bookmark": "Моя закладка",
   "Search bookmarks by comment, file or text": "Шукати закладки за коментарем, файлом або текстом",
   "Cannot open file for bookmark: ": "Не вдалося відкрити файл закладки: ",
+  "Delete all": "Видалити всі",
+  "Delete all bookmarks ({0})?": "Видалити всі закладки ({0})?",
+  "This cannot be undone.": "Цю дію не можна скасувати.",
   "Icon \"{0}\" not found": "Іконку \"{0}\" не знайдено"
 }

@@ -5,5 +5,8 @@
   "My Bookmark": "My Bookmark",
   "Search bookmarks by comment, file or text": "Search bookmarks by comment, file or text",
   "Cannot open file for bookmark: ": "Cannot open file for bookmark: ",
+  "Delete all": "Delete all",
+  "Delete all bookmarks ({0})?": "Delete all bookmarks ({0})?",
+  "This cannot be undone.": "This cannot be undone.",
   "Icon \"{0}\" not found": "Icon \"{0}\" not found"
 }

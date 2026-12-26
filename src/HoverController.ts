@@ -28,7 +28,11 @@ export default class HoverController {
           );
 
           for (const bk of this.bookmarks.getAllBookmarks()) {
-            if (selectionsOverlap(bk.selection, lineSel) && bk.comment) {
+            if (
+              bk.filePath === document.fileName &&
+              selectionsOverlap(bk.selection, lineSel) &&
+              bk.comment
+            ) {
               return new vscode.Hover(
                 new vscode.MarkdownString(String(bk.comment)),
                 line.range,

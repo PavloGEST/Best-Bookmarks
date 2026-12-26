@@ -6,6 +6,8 @@
   "cmd.deleteAllBookmarks": "Best Bookmarks: Alle Lesezeichen löschen",
   "cmd.searchBookmarks": "Best Bookmarks: Lesezeichen suchen",
   "cmd.renameBookmark": "Best Bookmarks: Lesezeichen umbenennen",
+  "cmd.nextBookmark": "Best Bookmarks: Nächstes Lesezeichen",
+  "cmd.previousBookmark": "Best Bookmarks: Vorheriges Lesezeichen",
   "config.title": "Best Bookmarks",
   "config.isHoverVisible": "Hover-Vorschau für Lesezeichen aktivieren",
   "config.isAfterOnLineVisible": "Lesezeichen-Kommentar nach der Zeile anzeigen",

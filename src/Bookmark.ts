@@ -40,8 +40,6 @@ export default class Bookmark extends vscode.TreeItem {
     };
   }
   private makeId(filePath: string, sel: vscode.Selection, color?: string) {
-    const f_path = filePath.split(/[\\/]/);
-    const len = f_path.length;
-    return `${f_path[len - 1]}:${sel.start.line}:${sel.start.character}:${sel.end.line}:${sel.end.character}:${color ?? ""}`;
+    return `${filePath}:${sel.start.line}:${sel.start.character}:${sel.end.line}:${sel.end.character}:${color ?? ""}`;
   }
 }
