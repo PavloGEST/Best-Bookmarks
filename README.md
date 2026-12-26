@@ -10,6 +10,8 @@
 
 **Colored code bookmarks for Visual Studio Code** — mark important lines with Red, Blue, and Green bookmarks, add comments, and navigate your codebase with ease.
 
+Check the latest changes in [CHANGELOG.md](CHANGELOG.md).
+
 <p align="center">
   <img src="media/screenshots/demo.gif" alt="Adding, searching and browsing bookmarks">
 </p>

@@ -10,6 +10,8 @@
 
 **Farbige Code-Lesezeichen für Visual Studio Code** — markieren Sie wichtige Zeilen mit roten, blauen und grünen Lesezeichen, fügen Sie Kommentare hinzu und navigieren Sie mühelos durch Ihre Codebasis.
 
+Die letzten Änderungen stehen in [CHANGELOG.md](CHANGELOG.md).
+
 <p align="center">
   <img src="media/screenshots/demo.gif" alt="Lesezeichen hinzufügen, suchen und durchblättern">
 </p>
